@@ -1,0 +1,6 @@
+line_id,actor,text,scene,direction,pronunciation,locale
+hero-001,Aster,Keep moving.,dock,urgent,,en-US
+guard-old,Guard,Halt!,gate,,,en-US
+removed-001,Guide,This way.,hall,,,en-US
+meta-001,Aster,Same words.,room-a,,,en-US
+unchanged-001,Aster,No change.,room,,,en-US

@@ -1,0 +1,6 @@
+line_id,actor,text,scene,direction,pronunciation,locale,supersedes
+hero-001,Aster,Keep going.,dock,breathless,,en-US,
+guard-new,Guard,Halt!,gate,,,en-US,guard-old
+new-001,Nox,At last.,vault,,,en-US,
+meta-001,Aster,Same words.,room-b,,,en-US,
+unchanged-001,Aster,No change.,room,,,en-US,
