@@ -119,6 +119,11 @@ def test_verify_fails_when_one_of_multiple_matching_takes_is_invalid(tmp_path: P
     "manifest",
     [
         {},
+        {
+            "schema_version": True,
+            "audio_policy": {"sample_rate": 48_000, "bit_depth": 24, "channels": 1},
+            "record": [],
+        },
         {"schema_version": 2, "audio_policy": {}, "record": []},
         {
             "schema_version": 1,

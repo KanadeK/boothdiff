@@ -140,7 +140,14 @@ def _read_manifest(path: Path) -> _Manifest:
         raw = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, UnicodeError, json.JSONDecodeError) as error:
         raise ManifestError(f"cannot read manifest: {path}") from error
-    if not isinstance(raw, dict) or raw.get("schema_version") != 1:
+    if not isinstance(raw, dict):
+        raise ManifestError("manifest schema_version must be 1")
+    schema_version = raw.get("schema_version")
+    if (
+        not isinstance(schema_version, int)
+        or isinstance(schema_version, bool)
+        or schema_version != 1
+    ):
         raise ManifestError("manifest schema_version must be 1")
 
     policy = raw.get("audio_policy")
