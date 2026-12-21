@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/KanadeK/boothdiff/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/boothdiff/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 Turn two approved dialogue scripts into actor-ready pickup sheets, then prove the returned WAV delivery is complete and technically consistent.
 
@@ -139,4 +139,4 @@ Contributions are welcome; read [CONTRIBUTING.md](CONTRIBUTING.md) first. The de
 
 ## License
 
-MIT
+MITNC-1.0

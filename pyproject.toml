@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Compile dialogue script revisions into actor pickup packs and verify delivered WAV files."
 readme = "README.md"
 requires-python = ">=3.11,<3.15"
-license = "MIT"
+license = { file = "LICENSE" }
 license-files = ["LICENSE"]
 authors = [{ name = "KanadeK", email = "121669563+KanadeK@users.noreply.github.com" }]
 keywords = ["voice-acting", "dialogue", "audio", "gamedev", "localization", "cli"]
